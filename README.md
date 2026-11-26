@@ -1,11 +1,11 @@
 # Inverx
 
-**Android Reverse Engineering · AI Security**
+**Full-Stack Development · Android Reverse Engineering · AI Security**
 
-**安卓逆向 · AI 安全**
+**全栈开发 · 安卓逆向 · AI 安全**
 
-Focused on Android reverse engineering, protocol analysis, jailbreak research, and AI safety evaluation.
+Exploring software engineering, Android reverse engineering, protocol analysis, and AI security. Building tools and applications through continuous learning and experimentation.
 
-专注于安卓逆向、协议分析、Jailbreak 研究与 AI 安全评估。
+探索软件工程、安卓逆向、协议分析与 AI 安全，通过持续学习和实践构建工具与应用。
 
-email:inverx008@gmail.com
+**Email:** inverx008@gmail.com
