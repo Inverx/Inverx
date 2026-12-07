@@ -1,6 +1,0 @@
-interface:
-  display_name: "Inverx "
-  short_description: "读取工作区规则，安全分析、分阶段汇报可见进度、边工作边讲解知识并持续归档任务状态"
-  default_prompt: "请使用 $inverx 读取当前工作目录中的 AGENTS.md、tool.md 和现有资料，自动建立或恢复受控分析工作区；全程严格按 [进行本次任务第N步操作]、操作目的：、执行命令：、（可选）学习卡：、观察结果： 的显式格式逐步输出并附带 Inverx 尾标。凡本步写、改、读代码或涉及技术机制，就用学习卡讲清为什么写这个脚本、处理流程、关键代码的函数参数与作用和背后机制；不讲 Agent 自身工具调用和查看工作区的杂务命令，不提问，零比喻零Emoji；禁止合并或静默调用工具，不披露私有思维链。"
-policy:
-  allow_implicit_invocation: true
